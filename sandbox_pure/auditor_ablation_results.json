@@ -1,0 +1,41 @@
+[
+  {
+    "config_name": "Config 1: Standard Neural + Lean Automation (Baseline)",
+    "disable_symbolic": false,
+    "paged_backtracking": true,
+    "solved": false,
+    "latency_ms": 65165.30882200459,
+    "termination_reason": "budget_exhausted",
+    "milestone_count": 7,
+    "trees_shelved": 13,
+    "backtrack_cycles": 1,
+    "trees_destroyed": 0,
+    "winning_script": null
+  },
+  {
+    "config_name": "Config 2: Symbolic Automation Ablation (No linarith/nlinarith)",
+    "disable_symbolic": true,
+    "paged_backtracking": true,
+    "solved": false,
+    "latency_ms": 60715.766912006075,
+    "termination_reason": "budget_exhausted",
+    "milestone_count": 20,
+    "trees_shelved": 11,
+    "backtrack_cycles": 7,
+    "trees_destroyed": 0,
+    "winning_script": null
+  },
+  {
+    "config_name": "Config 3: Search Topology Ablation (No Paged Shelving / Greedy Destructive)",
+    "disable_symbolic": false,
+    "paged_backtracking": false,
+    "solved": false,
+    "latency_ms": 41983.27918200812,
+    "termination_reason": "frontier_stalled_no_milestones",
+    "milestone_count": 4,
+    "trees_shelved": 0,
+    "backtrack_cycles": 0,
+    "trees_destroyed": 37,
+    "winning_script": null
+  }
+]

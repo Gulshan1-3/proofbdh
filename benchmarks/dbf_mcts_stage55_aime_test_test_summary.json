@@ -1,0 +1,13 @@
+{
+  "split": "test",
+  "tag": "stage55_aime_test",
+  "total_problems": 15,
+  "simulations_budget": 64,
+  "solved_count": 1,
+  "solve_percentage": 6.67,
+  "one_step_solves": 1,
+  "tree_search_solves": 0,
+  "diagnostic_repair_solves": 0,
+  "final_py_rss_gb": 1.24,
+  "final_tree_rss_gb": 1.24
+}

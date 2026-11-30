@@ -1,0 +1,13 @@
+{
+  "split": "test",
+  "tag": "stage54_multistep",
+  "total_problems": 244,
+  "simulations_budget": 64,
+  "solved_count": 66,
+  "solve_percentage": 27.05,
+  "one_step_solves": 62,
+  "tree_search_solves": 0,
+  "diagnostic_repair_solves": 4,
+  "final_py_rss_gb": 0.31,
+  "final_tree_rss_gb": 0.31
+}
